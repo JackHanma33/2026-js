@@ -1,0 +1,44 @@
+td {
+  width: 40px;
+  height: 40px;
+  border: solid 1px #000;
+}
+
+td.marked {
+  background-color: black;
+}
+
+table {
+  border-collapse: collapse;
+  display: inline-table;
+  margin: 2px;
+}
+
+.clock {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.colon {
+  font-size: 40px;
+  line-height: 200px;
+  padding: 0 6px;
+}
+
+.label {
+  margin-bottom: 4px;
+}
+
+.add {
+  margin: 16px 0;
+}
+
+#clocks .item {
+  margin-bottom: 20px;
+}
+
+#clocks .item button {
+  margin-left: 8px;
+}
