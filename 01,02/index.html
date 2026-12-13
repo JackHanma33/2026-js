@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <link rel="stylesheet" type="text/css" href="./style.css" />
+  <body>
+    <div class="local">
+      <div class="label">local</div>
+      <div class="clock" id="local-clock"></div>
+    </div>
+
+    <div class="add">
+      <select id="tz-select">
+        <option value="" disabled selected>timezone</option>
+        <option value="Europe/Moscow">Europe/Moscow</option>
+        <option value="Europe/London">Europe/London</option>
+        <option value="America/New_York">America/New_York</option>
+        <option value="Asia/Tokyo">Asia/Tokyo</option>
+        <option value="Asia/Dubai">Asia/Dubai</option>
+        <option value="Australia/Sydney">Australia/Sydney</option>
+        <option value="UTC">UTC</option>
+      </select>
+      <button id="add-btn">add</button>
+    </div>
+
+    <div id="clocks"></div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
