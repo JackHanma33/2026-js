@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Авторизация</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel" id="register-form" hidden>
+        <h1>Регистрация</h1>
+        <form id="register">
+          <label>
+            Имя пользователя
+            <input type="text" name="user" autocomplete="username" required />
+          </label>
+          <label>
+            Пароль
+            <input
+              type="password"
+              name="password"
+              autocomplete="new-password"
+              required
+            />
+          </label>
+          <button type="submit">Зарегистрироваться</button>
+        </form>
+        <p class="error" id="register-error" hidden></p>
+        <p class="switch">
+          Уже есть аккаунт?
+          <a href="#login" id="to-login">Войти</a>
+        </p>
+      </section>
+
+      <section class="panel" id="login-form" hidden>
+        <h1>Вход</h1>
+        <form id="login">
+          <label>
+            Имя пользователя
+            <input type="text" name="user" autocomplete="username" required />
+          </label>
+          <label>
+            Пароль
+            <input
+              type="password"
+              name="password"
+              autocomplete="current-password"
+              required
+            />
+          </label>
+          <button type="submit">Войти</button>
+        </form>
+        <p class="error" id="login-error" hidden></p>
+        <p class="switch">
+          Нет аккаунта?
+          <a href="#register" id="to-register">Зарегистрироваться</a>
+        </p>
+      </section>
+
+      <section class="panel panel-user" id="user-form" hidden>
+        <p class="greeting" id="greeting">Привет</p>
+        <button type="button" id="logout">Выйти</button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
